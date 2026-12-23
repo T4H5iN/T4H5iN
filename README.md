@@ -11,7 +11,7 @@
 
 ### <img src="https://media.giphy.com/media/Wj7lNjMNDxSmc/giphy.gif" width="35"> <samp>Hi, I'm Tahsin!</samp>
 
-<samp>I’m an **Information & Communication Engineering** graduate at **Bangladesh University of Professionals**. </samp>
+<samp>I’m an **Information & Communication Engineering** graduate from **Bangladesh University of Professionals** currently doing my masters. </samp>
 
 <samp>I wouldn't call myself an expert yet, but I love the process of turning ideas into working code. My journey right now is all about bridging the gap between **Web Development** and **Artificial Intelligence**.</samp>
 
