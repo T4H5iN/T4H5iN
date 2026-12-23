@@ -68,11 +68,6 @@
 >
 > <samp>I wanted to see if I could make an app that generates resume automatically on-the-go including matching jobs based on skills extracted from resume. It uses **React, Flask**, and the **Google Gemini API**.</samp>
 
-#### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Heart%20with%20Ribbon.png" alt="Heart" width="20" height="20" /> <samp>Humanity First Foundation | https://hffglobal.org/</samp>
-> <samp>*A charity website with secure payments.*</samp>
->
-> <samp>This project taught me how to handle real money transactions using the **Stripe API** and **PHP**.</samp>
-
 #### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer" width="20" height="20" /> <samp>BUP Maintenance Hub | https://bup-maintenance-hub.onrender.com/</samp>
 > <samp>*A demo backend system for university operations.*</samp>
 >
